@@ -1,0 +1,17 @@
+# pytest is only required for development; no runtime dependencies beyond the standard library.
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentrail"
+version = "0.1.0"
+description = "Core SENTRAIL intelligence engine (telemetry generator, anomaly detection, risk aggregation)."
+authors = [{"name" = "SENTRAIL Team", "email" = "team@example.com"}]
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.pytest.ini_options]
+addopts = "-ra -q"
+testpaths = ["tests"]
